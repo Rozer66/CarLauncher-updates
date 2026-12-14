@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.5",
-  "apkUrl": "https://github.com/Rozer66/CarLauncher-updates/releases/download/v2.5/CarLauncher-v2.5.apk",
-  "notes": "صوت البلوتوث يشتغل لحاله أول ما يتصل الهاتف"
+  "versionCode": 19,
+  "versionName": "2.6",
+  "apkUrl": "https://github.com/Rozer66/CarLauncher-updates/releases/download/v2.6/CarLauncher-v2.6.apk",
+  "notes": "الفيديو على الجوال ما عاد يوقف لحاله، بدون فتح نافذة البلوتوث"
 }
